@@ -78,6 +78,20 @@ The app features a custom update prompt that notifies users when a new version i
 
 <img src="https://raw.githubusercontent.com/maciekt07/TodoApp/main/screenshots/UpdatePrompt.png" alt="update prompt" width="260px" />
 
+### 📅 Advanced Date Filtering
+
+Filter your tasks by creation date with intuitive time-based options: Today, This Week or Custom Date Range
+The filter bar provides real-time task counting and easy filter management with a "Clear All" option for instant reset.
+
+<img src="https://raw.githubusercontent.com/maciekt07/TodoApp/main/screenshots/UpdatePrompt.png" alt="update prompt" width="260px" />
+
+### 🚩 Task Priority System
+
+Organize and prioritize your tasks with a comprehensive priority management system with 3 priority levels: Critical (red), High (orange), and Medium (yellow). Priority filtering of tasks enables.  
+Priority badges are seamlessly integrated into the task interface, appearing as colored dots with labels in the top-right corner of each task card.
+
+<img src="https://raw.githubusercontent.com/maciekt07/TodoApp/main/screenshots/UpdatePrompt.png" alt="update prompt" width="260px" />
+
 ### 📱 Custom Splash Screens
 
 The app automatically generates custom splash screens from a single HTML template for various iOS and iPadOS devices in both light and dark modes. These splash screens provide a smooth, native-like launch experience when the app is opened as a PWA.
